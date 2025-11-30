@@ -1,0 +1,8 @@
+pybit
+pandas
+numpy
+python-dotenv
+pydantic
+discord.py
+matplotlib
+mplfinance
